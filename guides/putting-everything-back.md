@@ -144,9 +144,13 @@ domain. At GoDaddy:
 
 Follow step 3 of [The website is down](website-is-down.md).
 
-Then, if your records file says **Always Use HTTPS: on** near the top and your records are at
-Cloudflare: open the domain in Cloudflare, then **SSL/TLS › Edge Certificates**, and turn on
-**Always Use HTTPS**. It sends anyone who types `http://` on to the secure `https://` address.
+Then, if your records are at Cloudflare, open the domain in Cloudflare, then **SSL/TLS › Edge
+Certificates**, and match the settings your records file lists near the top:
+
+- **Always Use HTTPS:** if your file says **on**, turn it on. It sends anyone who types
+  `http://` on to the secure `https://` address.
+- **Minimum TLS Version:** if your file has a **Minimum TLS** line, choose the version it names.
+  A domain new to Cloudflare starts at 1.0, which lets in older, less secure connections.
 
 ## 6. Check email and the website
 
