@@ -28,7 +28,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020  # v7.0.0
         with:
-          node-version: 24.19.0
+          node-version: 24.24.0
       # --secrets . also looks for secrets in every other file here, such as the guides.
       - if: github.repository != 'Freedom-of-Technology/almanac-template'
         run: node .tools/cli/check.mjs dns --secrets .
